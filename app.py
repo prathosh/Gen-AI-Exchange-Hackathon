@@ -5,7 +5,7 @@ import io
 import json
 import streamlit as st
 
-from improved_core import (
+from core import (
     parse_pdf_sections, parse_md_sections, chunk_text,
     generate_test_cases_for_section, export_json, export_markdown, Section
 )
