@@ -1,15 +1,14 @@
 
 # Automated Test Case Generation — Quick Start
 
-## What I changed
-- **Removed hardcoded secrets** and Windows-only paths.
-- Created a clean **core library** (`improved_core.py`) with:
+##The following code accomplishes 
   - PDF/Markdown parsing → sections
   - Heuristic chunking
   - Resilient OpenAI calls with **JSON response format** + retries
   - Typed `Section`/`TestCase` dataclasses
   - JSON/Markdown exporters
-- Built a **Streamlit front-end** (`app.py`) for upload, parameters, progress, and downloads.
+
+- A Streamlit front-end** (`app.py`) for upload, parameters, progress, and downloads.
 - Added a minimal **requirements.txt**.
 
 ## How to run
@@ -28,7 +27,7 @@ streamlit run app.py
 ```
 
 ## Files
-- `improved_core.py` — reusable library
+- `Core.py` — reusable library
 - `app.py` — Streamlit UI
 - `requirements.txt` — dependencies
 
