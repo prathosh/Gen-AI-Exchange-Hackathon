@@ -1,6 +1,6 @@
 
 """
-improved_core.py
+Core.py
 ----------------
 Core library for automated test-case generation from SRS-like documents.
 
